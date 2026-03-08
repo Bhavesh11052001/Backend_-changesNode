@@ -3,7 +3,7 @@ const express = require("express");
 const app= express();
 const {UserModel,TodoModel}=require("./db");
 const jwt= require("jsonwebtoken");
-const jwt_secret="ram";
+const jwt_secret=" ";
 const mongoose = require("mongoose");
 app.use(express.json());
 mongoose.connect("mongodb+srv://admin:test1234@cluster0.xteanfg.mongodb.net/todo_Bhavesh")
